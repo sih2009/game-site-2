@@ -1,0 +1,33 @@
+body {
+  font-family: "Pretendard", sans-serif;
+  background: linear-gradient(120deg, #7BDFF2, #B2F7EF);
+  text-align: center;
+  padding: 50px;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+button {
+  font-size: 18px;
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #FF9AA2;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #FFB7B2;
+}
+
+#result {
+  font-size: 20px;
+  margin-top: 30px;
+  color: #333;
+}
